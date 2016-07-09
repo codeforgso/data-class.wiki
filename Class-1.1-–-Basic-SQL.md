@@ -1,6 +1,7 @@
 Basic data insert, update, etc.
 
-```create table holidays2016 (
+```sql
+create table holidays2016 (
 name text,
 occurence date -- not when
 );
