@@ -1,6 +1,6 @@
 Basic data insert, update, etc.
 
-`create table holidays2016 (
+```create table holidays2016 (
 name text,
 occurence date -- not when
 );
@@ -20,7 +20,7 @@ update holidays2016 set year_dependent = true where name = 'MLK';
 
 update holidays2016 set year_dependent = true where name in ('President''s', 'Memorial', 'Labor', 'Thanksgiving');
 
-update holidays2016 set year_dependent = false where year_dependent = null;`
+update holidays2016 set year_dependent = false where year_dependent = null;```
 
 Day of week for each holiday.  Alter table alter column religious default false.  
 We do: Add Xmas and update rest for religious.
