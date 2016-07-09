@@ -67,6 +67,8 @@ create table "bi_permits" (
 
 copy bi_permits from '/Users/brendanyounger/Downloads/BI_Permits.csv' delimiter ',' csv header;
 
+https://s3.amazonaws.com/brendanyounger/BI_Permits.csv
+
 We do: find permits on your house.
 
 Find permits on your street.  How many?  
