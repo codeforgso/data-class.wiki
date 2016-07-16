@@ -20,4 +20,4 @@ update bi_permits
 set location = 
 st_transform(ST_SetSRID(st_makepoint(xcoord, ycoord), 2264), 4326)::geography
 
-
+select st_asgeojson(st_makepoint(-79.801034, 36.090519));
