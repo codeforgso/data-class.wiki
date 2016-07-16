@@ -18,7 +18,7 @@ create table public."loe_all_cases"
   "origin" text,
   "casestatus" text,
   "rentalstatus" text,
-  "censustract" real,
+  "censustract" text,
   "ownername" text,
   "ownername2" text,
   "ownermailaddr" text,
