@@ -14,3 +14,10 @@ Create new column, loc with geography type.  Do a search within 1.6 km for all t
 
 Do a union and get a geojson object.  Plug into: http://geojson.io/
 
+alter table bi_permits add column location geography;
+
+update bi_permits
+set location = 
+st_transform(ST_SetSRID(st_makepoint(xcoord, ycoord), 2264), 4326)::geography
+
+
