@@ -25,7 +25,7 @@ create table public."loe_all_cases"
   "ownermailaddr2" text,
   "ownermailcity" text,
   "ownermailstate" text,
-  "ownermailzip" integer,
+  "ownermailzip" text,
   "adlot" text,
   "usecode" text,
   "zoning" text,
