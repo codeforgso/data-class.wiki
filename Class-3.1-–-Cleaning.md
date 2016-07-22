@@ -98,3 +98,21 @@ lastupdate::date,
 casestatus::text
 from loe_all_violations;
 ```
+
+```sql
+create table case_history as
+select
+casehistoryid::text,
+casehistorysakey::int,
+casesakey::int,
+adsakey::int,
+casetype::text,
+casenumber::text,
+-- reserved word
+date::date as entrydate,
+actioncode::text,
+action::text,
+inspector::text,
+casestatus::text
+from loe_case_history;
+```
