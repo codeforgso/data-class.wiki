@@ -56,12 +56,15 @@ casenumber::text,
 inspectiondate::date,
 inspectiontype::text,
 inspector::text,
-compliant::text,
-unfounded,
+-- select distinct compliant from inspections;
+case when compliant = 'Y' then true when compliant = 'N' then false else null end as compliant,
+-- select distinct unfounded from inspections;
+case when unfounded is null then false else true end as unfounded,
 inspectiontypedesc::text,
 inspectionnotes::text,
 entrydate::date,
 lastupdate::date,
 casestatus::text
+-- no street address needed
 from loe_all_inspections
 ```
