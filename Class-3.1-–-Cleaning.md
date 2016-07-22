@@ -1,5 +1,5 @@
 ```sql
-create table all_cases as
+create table cases as
 select
 casetype::text,
 casenumber::text,
@@ -44,3 +44,24 @@ initcap(lower(fulladdress))::text
 from loe_all_cases;
 ```
 
+```sql
+create table inspections as
+select
+inspectionid::text,
+inspectionsakey::int,
+casesakey::int,
+adsakey::int,
+casetype::text,
+casenumber::text,
+inspectiondate::date,
+inspectiontype::text,
+inspector::text,
+compliant::text,
+unfounded,
+inspectiontypedesc::text,
+inspectionnotes::text,
+entrydate::date,
+lastupdate::date,
+casestatus::text
+from loe_all_inspections
+```
