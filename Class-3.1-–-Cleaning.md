@@ -40,3 +40,4 @@ ycoord::real,
 initcap(lower(fulladdress))::text
 from loe_all_cases;
 ```
+
