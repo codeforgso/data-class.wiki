@@ -68,3 +68,33 @@ casestatus::text
 -- no street address needed
 from loe_all_inspections
 ```
+
+```sql
+create table violations as
+select
+violationid::text,
+violationsakey::int,
+casesakey::int,
+adsakey::int,
+casetype::text,
+casenumber::text,
+numberofitems::int,
+violationcode::text,
+responsibleparty::text,
+violationdescription::text,
+comments::text,
+majorviolation::text,
+case when violationissued = 'Y' then true when violationissued = 'N' then false else null end as violationissued,
+issueddate::date,
+issuedby::text,
+case when violationcleared = 'Y' then true when violationcleared = 'N' then false else null end as violationcleared,
+cleardate::date,
+clearedby::text,
+case when violationreissued = 'Y' then true when violationreissued = 'N' then false else null end as violationreissued,
+reissuedate::date,
+reissuedby::text,
+entrydate::date,
+lastupdate::date,
+casestatus::text
+from loe_all_violations;
+```
