@@ -12,3 +12,5 @@ alter table case_history add foreign key (casenumber) references cases (casenumb
 ```
 
 Now delete a random case from `cases` and see how it disappears from the other tables.
+
+Left join cases to violations, inspections, and case_history.
