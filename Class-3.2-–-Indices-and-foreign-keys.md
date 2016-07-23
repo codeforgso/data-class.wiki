@@ -2,7 +2,7 @@
 create unique index on cases (casenumber);
 alter table cases add column location geometry;
 update cases set location = st_transform(st_setsrid(st_makepoint(xcoord, ycoord), 2264), 4326);
-create index on cases (location) using gist;
+create index on cases using gist(location) ;
 ```
 
 ```sql
