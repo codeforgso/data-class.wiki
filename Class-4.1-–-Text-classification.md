@@ -1,0 +1,1 @@
+https://blog.monkeylearn.com/creating-sentiment-analysis-model-with-scrapy-and-monkeylearn/
